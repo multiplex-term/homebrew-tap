@@ -12,23 +12,23 @@ class Mpx < Formula
   # a server the user does not want to install a Rust toolchain on.
   on_macos do
     on_arm do
-      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.1.2/mpx-v0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "a1b307e1abd7e768b3e72173b48a9fc184a258da95af68218ab8f0695f529c05"
+      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.2.0/mpx-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ea581ad624e581844c4f8b4feca8490af3ac169d32f0fe67a825eb6aa3de8685"
     end
     on_intel do
-      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.1.2/mpx-v0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "11344d15f463a537587007a7adf1bd31f51dfc52db59cd20e7520a7d38a21c5d"
+      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.2.0/mpx-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cc3a9b4eab709947c0de72eef62a5432f5694a6dd0b2b0f0ec5678e731c23e89"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.1.2/mpx-v0.1.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "846384bd51065819ad20aab8cd126e0d016e2e78c5e07ba6a2faf88445483368"
+      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.2.0/mpx-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "96d1ea09a4bfd529dcd4672d3e8d4d378dfc6a06fad0ac45288b11025c8fc264"
     end
     on_intel do
-      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.1.2/mpx-v0.1.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2949c98b94ebd44604b844ae83d57861f1645c31ecb185581e98786627fc0784"
+      url "https://github.com/multiplex-term/mpx-cli/releases/download/v0.2.0/mpx-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d70224591b856339039d3e28128cc38849794c0bf114f355719519ba88f7b9e5"
     end
   end
 

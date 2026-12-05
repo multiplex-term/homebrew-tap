@@ -30,7 +30,7 @@ jobs:
       # multiplex-term/tap/mpx` itself) resolve the tap to a repo with the
       # homebrew- prefix, and only a registered tap can be audited, since
       # `brew audit <path>` is disabled in current Homebrew.
-      - uses: Homebrew/actions/setup-homebrew@master
+      - uses: Homebrew/actions/setup-homebrew@main
       - name: style
         run: brew style multiplex-term/tap/mpx
       - name: audit
